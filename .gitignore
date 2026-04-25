@@ -1,0 +1,11 @@
+.idea/
+.smarttomcat/
+out/
+target/
+*.iml
+
+src/main/resources/data/words.db
+web/WEB-INF/data/words.db
+
+*.log
+hs_err_pid*

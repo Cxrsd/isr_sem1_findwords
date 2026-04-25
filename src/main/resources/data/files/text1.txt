@@ -1,0 +1,29 @@
+Contents of the JDK
+This section contains a general summary of the files and directories in the JDK.
+
+Executables
+(In the bin/ subdirectory) An implementation of the Java Runtime Environment (JRE). The JRE includes a Java Virtual Machine (JVM™), class libraries, and other files that support the execution of programs written in the Java programming language. This directory also includes tools and utilities that will help you develop, execute, debug, and document programs written in the Java programming language. For further information, see the JDK 21 tools specification at https://docs.oracle.com/en/java/javase/21/docs/specs/man/index.html
+
+Configuration files
+(In the conf/ subdirectory) Files that contain user-configurable options. Files in this directory can be edited to change the JDK's access permissions, configure security algorithms, and set the Java Cryptography Extension Policy Files which might be used to limit the JDK's cryptographic strength.
+
+C header Files
+(In the include/ subdirectory) C-language header files that support native-code programming with the Java Native Interface and the Java Virtual Machine (JVM) Debugger Interface.
+
+Compiled Java Modules
+(in the jmods/ subdirectory) Compiled modules used by jlink to create custom runtimes.
+
+Copyright and License files
+(in the legal/ subdirectory) License and copyright files for each module. Includes third party notices as .md (markdown)files.
+
+Additional Libraries
+(In the lib/ subdirectory) Additional class libraries and support files required by the JDK. These files are not intended for external use.
+
+Configuration
+Configuring the JRE or JDK is not considered a modification for redistribution purposes.
+
+You may configure the software by modifying the files under the conf/ directory as per the Java Platform, Standard Edition (Java SE) Documentation, including selecting one or creating your own Java Cryptography Extension policy file under conf/security/policy. Once you select or create your own you are not required to include alternative policy files.
+
+Root CA certificates may be added to or removed from the Java SE certificate file located in lib/security/cacerts through the use of the keytool utility available in the bin/ subdirectory of the JDK.
+
+You may update the Timezone data included in the Java Runtime Environment by using the Java Time Zone Updater tool available in the Java SE Downloads page.
